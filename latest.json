@@ -1,0 +1,13 @@
+{
+  "name": "VyseTV (Latest)",
+  "identifier": "com.vyse.vyseTv",
+  "iconURL": "https://raw.githubusercontent.com/appsilo/repo-vysetv/refs/heads/main/vysetv_mark_resized320.png",
+  "apps": [
+    {
+      "name": "VyseTV",
+      "bundleIdentifier": "com.vyse.vyseTv",
+      "iconURL": "https://raw.githubusercontent.com/appsilo/repo-vysetv/refs/heads/main/vysetv_mark_resized320.png",
+      "downloadURL": "https://gitlab.com/ayman707-ux/vysetvdownloads/-/releases/permalink/latest/downloads/VyseTV-unsigned.ipa"
+    }
+  ]
+}
